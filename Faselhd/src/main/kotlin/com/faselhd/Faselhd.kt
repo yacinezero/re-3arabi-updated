@@ -45,7 +45,7 @@ import com.lagradost.cloudstream3.utils.getQualityFromName
 
 class FASELHD(private val context: Context) : MainAPI() {
     override var name = "FASELHD"
-    override var mainUrl = "https://www.faselhds.life"
+    override var mainUrl = "https://fasselhd.com"
     override var lang = "ar"
     override val hasMainPage = true
     override val supportedTypes = setOf(TvType.Movie, TvType.TvSeries, TvType.Anime)

@@ -10,7 +10,7 @@ import com.lagradost.cloudstream3.MainAPI
 import com.lagradost.cloudstream3.TvType
 import com.lagradost.cloudstream3.utils.ExtractorLink
 class Arabseed : MainAPI() {
-    override var mainUrl = "https://a.asd.homes"
+    override var mainUrl = "https://asd.pics"
     override var name = "Arabseed"
     override var lang = "ar"
     override val hasMainPage = true

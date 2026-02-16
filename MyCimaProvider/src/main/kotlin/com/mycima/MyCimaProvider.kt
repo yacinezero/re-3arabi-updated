@@ -8,7 +8,7 @@ import com.lagradost.cloudstream3.utils.*
 import org.jsoup.nodes.Element
 class MyCima : MainAPI() {
     override var lang = "ar"
-    override var mainUrl = "https://mycima.pics"
+    override var mainUrl = "https://wecima.click"
     override var name = "MyCima"
     override val usesWebView = false
     override val hasMainPage = true
